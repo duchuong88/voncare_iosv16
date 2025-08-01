@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyBZi3saG8pCR9Ai9OD50IDd_HJqUW3DVhQ</string>
+	<key>GCM_SENDER_ID</key>
+	<string>366517013787</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>voncare.ezs</string>
+	<key>PROJECT_ID</key>
+	<string>von-care</string>
+	<key>STORAGE_BUCKET</key>
+	<string>von-care.firebasestorage.app</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:366517013787:ios:7a0aef591cc1fd514897be</string>
+	<key>DATABASE_URL</key>
+	<string>https://von-care-default-rtdb.firebaseio.com</string>
+</dict>
+</plist>

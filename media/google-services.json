@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "366517013787",
+    "firebase_url": "https://von-care-default-rtdb.firebaseio.com",
+    "project_id": "von-care",
+    "storage_bucket": "von-care.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:366517013787:android:91d94e9aac2556cb4897be",
+        "android_client_info": {
+          "package_name": "voncare.ezs"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDQBMl9g6ogLzpCn9gIzbqFTFouHh7_6tM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
